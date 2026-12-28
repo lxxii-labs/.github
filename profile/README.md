@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD033 MD041 -->
+
 <p align="center">
   <img src="../assets/logo.png" width="512" alt="LXXII">
 </p>
